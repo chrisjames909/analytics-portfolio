@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Delivery Operations Scorecard | Chris James</title>
+  <link rel="stylesheet" href="../styles.css">
+  <script src="data.js" defer></script>
+  <script src="../report.js" defer></script>
+</head>
+<body>
+  <main data-report="delivery">
+    <a class="back" href="../">← Analytics portfolio</a>
+    <p class="eyebrow">Business operations · Simulated data</p>
+    <h1>Delivery Operations Scorecard</h1>
+    <p class="intro">Where are deliveries missing the four-day service target?</p>
+    <form class="filters" aria-label="Dashboard filters">
+      <label>Region <select id="segment"><option value="">All regions</option></select></label>
+      <label>Quarter <select id="quarter"><option value="">Full year 2025</option><option value="1">Q1</option><option value="2">Q2</option><option value="3">Q3</option><option value="4">Q4</option></select></label>
+    </form>
+    <section id="summary" class="kpis" aria-label="Delivery KPIs" aria-live="polite"></section>
+    <section class="panel"><h2>On-time rate by order month</h2><p>90% service target. Rates use completed deliveries as the denominator.</p><div id="trend"></div></section>
+    <section class="panel"><h2>Region breakdown</h2><div class="table-wrap" tabindex="0" aria-label="Delivery region table"><table><thead><tr><th scope="col">Region</th><th scope="col">Orders</th><th scope="col">Late</th><th scope="col">Cancelled</th><th scope="col">On time</th></tr></thead><tbody id="breakdown"></tbody></table></div><p id="finding"></p></section>
+    <footer><a href="analysis.sql">SQL query</a><a href="deliveries_raw.csv">Raw export</a><a href="deliveries.csv">Clean data</a><a href="quality.json">Quality report</a></footer>
+  </main>
+</body>
+</html>

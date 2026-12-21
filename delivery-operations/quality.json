@@ -1,0 +1,9 @@
+{
+  "deliveries": {
+    "raw_rows": 6103,
+    "kept": 6062,
+    "standardized_rows": 187,
+    "duplicate_rows": 27,
+    "rejected_rows": 14
+  }
+}
