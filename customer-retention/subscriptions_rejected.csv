@@ -1,0 +1,8 @@
+customer_id,observation_date,plan,tenure_months,tickets_30d,usage_days_30d,monthly_fee_cents,churned_30d,reason
+3139,01/25/2025,  basic  ,21,4,9,2900,2,"CHECK constraint failed: churned_30d IN (0, 1)"
+3600,2025-02-10,Plus,16,1,15,5900,2,"CHECK constraint failed: churned_30d IN (0, 1)"
+4061,2025-04-24,Plus,27,1,2,5900,2,"CHECK constraint failed: churned_30d IN (0, 1)"
+4522,2025-06-27,Plus,16,2,26,5900,2,"CHECK constraint failed: churned_30d IN (0, 1)"
+4983,2025-08-18,Basic,5,0,18,2900,2,"CHECK constraint failed: churned_30d IN (0, 1)"
+5444,2025-09-02,Premium,29,0,15,9900,2,"CHECK constraint failed: churned_30d IN (0, 1)"
+5905,2025-11-29,Plus,29,1,12,5900,2,"CHECK constraint failed: churned_30d IN (0, 1)"

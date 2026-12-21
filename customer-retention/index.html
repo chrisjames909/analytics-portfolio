@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Customer Churn &amp; Retention | Chris James</title>
+  <link rel="stylesheet" href="../styles.css">
+  <script src="data.js" defer></script>
+  <script src="../report.js" defer></script>
+</head>
+<body>
+  <main data-report="retention">
+    <a class="back" href="../">← Analytics portfolio</a>
+    <p class="eyebrow">Customer analytics · Simulated data</p>
+    <h1>Customer Churn &amp; Retention</h1>
+    <p class="intro">Which subscribers should a retention team prioritize for a pilot?</p>
+    <form class="filters" aria-label="Dashboard filters">
+      <label>Plan <select id="segment"><option value="">All plans</option></select></label>
+      <label>Risk tier <select id="channel"><option value="">All tiers</option></select></label>
+      <label>Quarter <select id="quarter"><option value="">Full year 2025</option><option value="1">Q1</option><option value="2">Q2</option><option value="3">Q3</option><option value="4">Q4</option></select></label>
+    </form>
+    <section id="summary" class="kpis" aria-label="Retention KPIs" aria-live="polite"></section>
+    <section class="panel"><h2>30-day churn rate by observation month</h2><p>Cancellation in the 30 days after observation. Bars use a 0–100% scale.</p><div id="trend"></div></section>
+    <section class="panel"><h2>Risk tier breakdown</h2><div class="table-wrap" tabindex="0" aria-label="Churn by tier"><table><thead><tr><th scope="col">Tier</th><th scope="col">Customers</th><th scope="col">Cancelled</th><th scope="col">Churn rate</th><th scope="col">Monthly fees lost</th></tr></thead><tbody id="breakdown"></tbody></table></div><p id="finding"></p></section>
+    <footer><a href="analysis.sql">SQL query</a><a href="subscriptions_raw.csv">Raw export</a><a href="subscriptions.csv">Clean data</a><a href="quality.json">Quality report</a></footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,9 @@
+{
+  "subscriptions": {
+    "raw_rows": 3159,
+    "kept": 3138,
+    "standardized_rows": 97,
+    "duplicate_rows": 14,
+    "rejected_rows": 7
+  }
+}
