@@ -1,0 +1,9 @@
+{
+  "sales": {
+    "raw_rows": 3017,
+    "kept": 2996,
+    "standardized_rows": 93,
+    "duplicate_rows": 14,
+    "rejected_rows": 7
+  }
+}

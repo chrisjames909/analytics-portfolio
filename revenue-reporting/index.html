@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Revenue vs. Plan Dashboard | Chris James</title>
+  <link rel="stylesheet" href="../styles.css">
+  <script src="data.js" defer></script>
+  <script src="../report.js" defer></script>
+</head>
+<body>
+  <main data-report="revenue">
+    <a class="back" href="../">← Analytics portfolio</a>
+    <p class="eyebrow">Management reporting · Simulated data</p>
+    <h1>Revenue vs. Plan Dashboard</h1>
+    <p class="intro">Which categories and sales channels are driving the gap to plan?</p>
+    <form class="filters" aria-label="Dashboard filters">
+      <label>Category <select id="segment"><option value="">All categories</option></select></label>
+      <label>Channel <select id="channel"><option value="">All channels</option></select></label>
+      <label>Quarter <select id="quarter"><option value="">Full year 2025</option><option value="1">Q1</option><option value="2">Q2</option><option value="3">Q3</option><option value="4">Q4</option></select></label>
+    </form>
+    <section id="summary" class="kpis" aria-label="Revenue KPIs" aria-live="polite"></section>
+    <section class="panel"><h2>Monthly net revenue and target</h2><p><span class="key actual"></span> Net revenue <span class="key plan"></span> Target</p><div id="trend"></div></section>
+    <section class="panel"><h2>Category and channel breakdown</h2><div class="table-wrap" tabindex="0" aria-label="Revenue variance table"><table><thead><tr><th scope="col">Category</th><th scope="col">Channel</th><th scope="col">Net revenue</th><th scope="col">Target</th><th scope="col">Variance</th></tr></thead><tbody id="breakdown"></tbody></table></div><p id="finding"></p></section>
+    <footer><a href="analysis.sql">SQL query</a><a href="sales_raw.csv">Raw export</a><a href="sales.csv">Clean sales</a><a href="targets.csv">Targets CSV</a><a href="quality.json">Quality report</a></footer>
+  </main>
+</body>
+</html>

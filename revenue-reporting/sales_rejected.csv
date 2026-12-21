@@ -1,0 +1,8 @@
+order_id,order_date,category,channel,gross_cents,discount_cents,refund_cents,reason
+2997,01/04/2025,  accessories  ,  direct  ,6000,-100,0,CHECK constraint failed: discount_cents BETWEEN 0 AND gross_cents
+3458,2025-02-26,Technology,Marketplace,35000,-100,0,CHECK constraint failed: discount_cents BETWEEN 0 AND gross_cents
+3919,2025-04-07,Storage,Wholesale,35000,-100,0,CHECK constraint failed: discount_cents BETWEEN 0 AND gross_cents
+4380,2025-06-10,Storage,Marketplace,15000,-100,0,CHECK constraint failed: discount_cents BETWEEN 0 AND gross_cents
+4841,2025-08-26,Home Office,Marketplace,45000,-100,0,CHECK constraint failed: discount_cents BETWEEN 0 AND gross_cents
+5302,2025-10-17,Accessories,Wholesale,12000,-100,0,CHECK constraint failed: discount_cents BETWEEN 0 AND gross_cents
+5763,2025-12-06,Accessories,Direct,12000,-100,0,CHECK constraint failed: discount_cents BETWEEN 0 AND gross_cents
